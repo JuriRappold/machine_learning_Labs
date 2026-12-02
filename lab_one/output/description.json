@@ -1,0 +1,93 @@
+{
+    "columns": {
+        "Area": {
+            "num_of_null_values": 33,
+            "type": "float64"
+        },
+        "Area Units": {
+            "num_of_null_values": 0,
+            "type": "str"
+        },
+        "Crop": {
+            "num_of_null_values": 32,
+            "type": "str"
+        },
+        "District": {
+            "num_of_null_values": 0,
+            "type": "str"
+        },
+        "Production": {
+            "num_of_null_values": 4993,
+            "type": "float64"
+        },
+        "Production Units": {
+            "num_of_null_values": 0,
+            "type": "str"
+        },
+        "Season": {
+            "num_of_null_values": 1,
+            "type": "str"
+        },
+        "State": {
+            "num_of_null_values": 0,
+            "type": "str"
+        },
+        "Year": {
+            "num_of_null_values": 0,
+            "type": "str"
+        },
+        "Yield": {
+            "num_of_null_values": 33,
+            "type": "float64"
+        }
+    },
+    "duplicate_values": 0,
+    "missing_values": {
+        "Area": 33,
+        "Area Units": 0,
+        "Crop": 32,
+        "District": 0,
+        "Production": 4993,
+        "Production Units": 0,
+        "Season": 1,
+        "State": 0,
+        "Year": 0,
+        "Yield": 33
+    },
+    "numerical_statistics": {
+        "Area": {
+            "25%": 74.0,
+            "50%": 532.0,
+            "75%": 4110.0,
+            "count": 345374.0,
+            "max": 8580100.0,
+            "mean": 11670.191258244686,
+            "min": 0.004,
+            "std": 45838.42663755213
+        },
+        "Production": {
+            "25%": 87.0,
+            "50%": 717.0,
+            "75%": 7176.0,
+            "count": 340414.0,
+            "max": 1597800000.0,
+            "mean": 958371.1486639767,
+            "min": 0.0,
+            "std": 21529855.08842387
+        },
+        "Yield": {
+            "25%": 0.5467420930018827,
+            "50%": 1.0,
+            "75%": 2.4670797264257187,
+            "count": 345374.0,
+            "max": 43958.333333333336,
+            "mean": 79.40756931424346,
+            "min": 0.0,
+            "std": 916.6287440944133
+        }
+    },
+    "shape(RxC)": {
+        "columns": 10,
+        "rows": 345407
+    }
+}
